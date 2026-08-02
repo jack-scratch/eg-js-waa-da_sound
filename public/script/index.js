@@ -6,7 +6,6 @@ document.addEventListener("DOMContentLoaded", async function() {
 	osc.type = "sine";
 	osc.frequency.setValueAtTime(440., ctx.currentTime);
 
-
 	osc.connect(ctx.destination);
 
 	document.addEventListener("mousedown", function() {
